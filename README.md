@@ -7,6 +7,7 @@ I mainly work with **Next.js** & **React** for the front end and **Express.js** 
 Outside of coding, I lead **Wowl Studios**, a small team of friends creating **developer tools, websites, and game scripts**.  
 
 - 🌐 Personal site: [alpdurak.com.tr](https://alpdurak.com.tr)
+- 📱 My Mobile App: [Birthrack](https://birthrack.app/) - currently only on **iOS**, working on Android version
 - 👥 My Development Group: [Wowl Studios](https://wowl.tr/)
 - 🏫 Project highlight: [Kampus Kreş](https://kampuskres.com.tr) - developed with **Wowl Studios**  
 - 🛠️ Currently working on: an **open-source project** (stay tuned 👀)  
